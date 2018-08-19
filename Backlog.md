@@ -32,3 +32,6 @@
     * containerize the web(ruby)
     * containerize the server(java)
 * New home page
+  * Design
+* User's home page
+  * Design
