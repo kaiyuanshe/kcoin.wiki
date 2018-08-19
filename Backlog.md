@@ -6,6 +6,8 @@
     * Call java api synchronous by now
     * Asynchronous invoke in future
     * Guard thread/process to make sure it's committed in BCS
+* BCS integraion
+  * issue that invoke API gets very slow after several calling
 * Import Project
   * Import project very slow
   * Init total token amount
@@ -25,13 +27,13 @@
       * Show the real balance stored in Chain code, for both XToken and KToken
       * Cache for better performance?
         * Distributed cache
+* New home page
+  * Design
+* User's home page
+  * Design
 * Deployment
   * CI/CD?
   * Separated prod server(s) with BCS servers
   * K8S
     * containerize the web(ruby)
     * containerize the server(java)
-* New home page
-  * Design
-* User's home page
-  * Design
