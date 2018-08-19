@@ -7,6 +7,7 @@
     * Asynchronous invoke in future
     * Guard thread/process to make sure it's committed in BCS
 * Import Project
+  * Import project very slow
   * Init total token amount
   * Init member token
     * Allow owner to specify while importing
