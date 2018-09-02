@@ -1,6 +1,7 @@
 * Github integation
   * DB design to save the events
     * Create unactivated users in case user accounts in the events not activated
+    * X-Hub-Signature
   * Trigger chain code execution 
     * Call java api synchronous by now
     * Asynchronous invoke in future
