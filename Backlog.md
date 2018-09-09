@@ -33,8 +33,11 @@
         * Distributed cache
 * New home page
   * Design
-* User's home page
-* Deployment
+* User
+  * home page implementation
+  * registered user should be able to bind their social accounts like github.
+    * **What if the email doesn't match**?
+* Deploymeit
   * CI/CD?
   * Separated prod server(s) with BCS servers
   * K8S
