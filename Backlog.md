@@ -1,5 +1,4 @@
 * Github integation
-  * X-Hub-Signature
   * Trigger chain code execution 
     * Call java api synchronous by now
     * Asynchronous invoke in future
