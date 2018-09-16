@@ -17,6 +17,7 @@
       * need design the algorythm
   * Send email to un-activated user
 * Project detail
+  * total supply api and integration
   * List history transactions
     * New history query api in chain code by token symbol
     * Integration with Java api
