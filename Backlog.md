@@ -35,6 +35,7 @@
   * home page implementation
   * registered user should be able to bind their social accounts like github.
     * **What if the email doesn't match**?
+* Email delivery service like sendGrid
 * Deploymeit
   * CI/CD?
   * Separated prod server(s) with BCS servers
