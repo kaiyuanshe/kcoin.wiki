@@ -40,6 +40,9 @@
   * Constants
   * cleanup server codes
     * health check api
+* admin 
+  * admin controller
+  * admin site
 * Deployment
   * CI/CD?
   * Separated prod server(s) with BCS servers
