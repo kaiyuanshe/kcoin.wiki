@@ -44,6 +44,8 @@
   * admin controller
   * admin site
 * Deployment
+  * setup logrotate
+  * scale up
   * CI/CD?
   * Separated prod server(s) with BCS servers
   * K8S
