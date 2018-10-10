@@ -36,6 +36,9 @@
     * **What if the email doesn't match**?
   * admin management
 * Email delivery service like sendGrid
+* infrastucture
+  * Constants
+  * cleanup server codes
 * Deployment
   * CI/CD?
   * Separated prod server(s) with BCS servers
