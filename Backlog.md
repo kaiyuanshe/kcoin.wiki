@@ -2,7 +2,6 @@
   * Trigger chain code execution 
     * Asynchronous invoke
     * Guard thread/process to make sure it's committed in BCS
-  * make sure no duplicate webhook
 * KCoin
   * 注资
 * 商城？门票兑换
