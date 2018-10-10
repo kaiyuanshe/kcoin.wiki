@@ -39,6 +39,7 @@
 * infrastucture
   * Constants
   * cleanup server codes
+    * health check api
 * Deployment
   * CI/CD?
   * Separated prod server(s) with BCS servers
