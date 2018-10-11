@@ -32,6 +32,7 @@
 * New home page
   * Design
 * User
+  * login page redirect url
   * home page implementation
   * registered user should be able to bind their social accounts like github.
     * **What if the email doesn't match**?
