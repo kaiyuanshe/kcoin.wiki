@@ -1,4 +1,5 @@
 * Github integation
+  * issue close event
   * Trigger chain code execution 
     * Asynchronous invoke
     * Guard thread/process to make sure it's committed in BCS
