@@ -1,3 +1,5 @@
+* chain code
+  * history or transaction to avoid db and provide better query
 * Github integation
   * issue close event
   * Trigger chain code execution 
