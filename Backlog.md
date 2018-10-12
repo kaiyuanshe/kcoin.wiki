@@ -1,5 +1,6 @@
 * chain code
   * history or transaction to avoid db and provide better query
+  * i18n in chain code comments using placeholders
 * Github integation
   * issue close event
   * Trigger chain code execution 
