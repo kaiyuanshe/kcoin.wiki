@@ -45,6 +45,7 @@
   * email management: add email, remove email, verify email, set email primary
 * Email delivery service like sendGrid
 * infrastucture
+  * error pages
   * Constants
   * cleanup server codes
     * health check api
