@@ -34,8 +34,10 @@
       * Show the real balance stored in Chain code, for both XToken and KToken
       * Cache for better performance?
         * Distributed cache
-* New home page
-  * Design
+* Design
+  * New home page
+  * footer
+  * admin console
 * User
   * login page redirect url
   * home page implementation
