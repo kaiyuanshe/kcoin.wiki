@@ -42,6 +42,7 @@
   * registered user should be able to bind their social accounts like github.
     * **What if the email doesn't match**?
   * admin management
+  * verify email
 * Email delivery service like sendGrid
 * infrastucture
   * Constants
