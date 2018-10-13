@@ -8,9 +8,7 @@
     * Guard thread/process to make sure it's committed in BCS
 * KCoin
   * 增发
-* 商城？门票兑换
-* 支持开源年度调查
-  * 所有参与调查的人，会留下一个邮箱。等到KCoin平台的早期版本上线正式运行，就给他们发邮件。所有凭借邮件注册并登录KCoin平台的人，就可以在他的账户里，收到10个KCoin。另外，关于KCoin的价值，我想基本上是1个KCoin等于1元钱。所以，将来如果推出开源年会的门票，价格假设是99元，那就相当于参加调查的人，门票打9折。如果他们还有其他的参与开源社的开源项目的行为，可以进一步减免
+* 商城
 * Import Project
   * Improve the project list and import procedure
     * need to list orgs/teams first and then list projects by org/team/user
@@ -47,6 +45,7 @@
   * email management: add email, remove email, verify email, set email primary
 * Email delivery service like sendGrid
 * infrastucture
+  * header: highlight selected navigation item
   * error pages
   * Constants
   * cleanup server codes
