@@ -37,7 +37,7 @@
   * footer
   * admin console
 * User
-  * login page redirect url
+  * user binding. If user registered and then login with github(forced or binding) with another email, the two user should be considered as one. Might need to remove clear user info
   * home page implementation
   * registered user should be able to bind their social accounts like github.
     * **What if the email doesn't match**?
