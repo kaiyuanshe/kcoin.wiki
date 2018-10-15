@@ -1,24 +1,17 @@
 * chain code
   * history or transaction to avoid db and provide better query
   * i18n in chain code comments using placeholders
+  * 增发kcoin/token
 * Github integation
   * issue close event
   * Trigger chain code execution 
     * Asynchronous invoke
     * Guard thread/process to make sure it's committed in BCS
-* KCoin
-  * 增发
 * 商城
-* Import Project
+* Project Import
   * Improve the project list and import procedure
     * need to list orgs/teams first and then list projects by org/team/user
     * also need paging of search on the UI
-  * Init total token amount
-  * Init member token
-    * Allow owner to specify while importing
-    * Or allow to read the history from github
-      * need design the algorythm
-  * Send email to un-activated user
 * Project detail
   * add other owner
   * total supply api and integration
@@ -36,12 +29,12 @@
   * New home page
   * footer
   * admin console
-* User
+* Auth
+  * User should login automatically after joined kcoin. Currently need to login again
   * user binding. If user registered and then login with github(forced or binding) with another email, the two user should be considered as one. Might need to remove clear user info
-  * home page implementation
+* User
   * registered user should be able to bind their social accounts like github.
     * **What if the email doesn't match**?
-  * admin management
   * email management: add email, remove email, verify email, set email primary
 * Email delivery service like sendGrid
 * infrastucture
@@ -51,8 +44,8 @@
   * cleanup server codes
     * health check api
 * admin 
-  * admin controller
   * admin site
+  * add other admin
 * Deployment
   * setup logrotate
   * scale up
