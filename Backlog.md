@@ -3,7 +3,10 @@
   * i18n in chain code comments using placeholders
   * 增发kcoin/token
 * Github integation
-  * issue close event
+  * more events:
+    * issue close event
+    * issue open and tagged
+    * pull request merged
   * Trigger chain code execution 
     * Asynchronous invoke
     * Guard thread/process to make sure it's committed in BCS
@@ -12,19 +15,17 @@
   * Improve the project list and import procedure
     * need to list orgs/teams first and then list projects by org/team/user
     * also need paging of search on the UI
+* Project List
+  * header: highlight selected navigation item
+  * Hover effect on project item
+  * show title on each item
 * Project detail
   * add other owner
-  * total supply api and integration
   * List history transactions
     * New history query api in chain code by token symbol
     * Integration with Java api
-  * List all members
-    * New query users api in chain code by token symbol
-    * integration with java api
-      * unactivated user should be shown distinctively
-      * Show the real balance stored in Chain code, for both XToken and KToken
-      * Cache for better performance?
-        * Distributed cache
+  * Cache for better performance?
+    * Distributed cache
 * Design
   * New home page
   * footer
@@ -38,7 +39,6 @@
   * email management: add email, remove email, verify email, set email primary
 * Email delivery service like sendGrid
 * infrastucture
-  * header: highlight selected navigation item
   * error pages
   * Constants
   * cleanup server codes
@@ -47,7 +47,6 @@
   * admin site
   * add other admin
 * Deployment
-  * setup logrotate
   * scale up
   * CI/CD?
   * Separated prod server(s) with BCS servers
