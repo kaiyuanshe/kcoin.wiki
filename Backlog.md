@@ -1,4 +1,5 @@
-* chain code
+* chain code and integration
+  * Cache!
   * history or transaction to avoid db and provide better query
   * i18n in chain code comments using placeholders
   * 增发kcoin/token
